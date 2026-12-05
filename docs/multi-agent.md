@@ -1,7 +1,9 @@
-Planner Agent
-Research Agent
-Executor Agent
-Validator Agent
-Orchestration Patterns
-Communication Mechanisms
-Enterprise Use Cases
+# Multi-Agent Architecture
+
+- Planner Agent
+- Research Agent
+- Executor Agent
+- Critic Agent
+- Communication Patterns
+- Orchestration
+- Enterprise Examples

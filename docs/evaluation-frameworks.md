@@ -1,6 +1,15 @@
-- Hallucination Detection
-- Groundedness
-- Relevancy
-- Task Completion
-- Latency
-- Agent Reliability
+Task Success Rate
+
+Groundedness
+
+Hallucination Rate
+
+Latency
+
+Cost
+
+Reliability
+
+Human Evaluation
+
+Agent Benchmarking

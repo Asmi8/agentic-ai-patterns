@@ -1,6 +1,6 @@
-Hallucination Detection
-Grounding Accuracy
-Task Completion Rate 
-Latency
-Response Quality
-Agent Reliability
+- Hallucination Detection
+- Groundedness
+- Relevancy
+- Task Completion
+- Latency
+- Agent Reliability

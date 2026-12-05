@@ -1,4 +1,4 @@
-RAG Integration in Agentic AI
+# RAG Integration in Agentic AI
 ## What is RAG
 What is Retrieval-Augmented Generation (RAG)?
 
